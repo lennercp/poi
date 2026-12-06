@@ -1,0 +1,2 @@
+cpu-bound-fb5f9db9d-mmbpl -> {"limits":{"cpu":"5876m","memory":"512Mi"},"requests":{"cpu":"1469m","memory":"256Mi"}}
+cpu-bound-fb5f9db9d-q4g89 -> {"limits":{"cpu":"7344m","memory":"512Mi"},"requests":{"cpu":"1836m","memory":"256Mi"}}

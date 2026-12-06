@@ -1,0 +1,2 @@
+memory-bound-b5fb6cb98-dx787 -> {"limits":{"cpu":"4672m","memory":"1841466728"},"requests":{"cpu":"1168m","memory":"920733364"}}
+memory-bound-b5fb6cb98-pvfgh -> {"limits":{"cpu":"4672m","memory":"1841466728"},"requests":{"cpu":"1168m","memory":"920733364"}}
