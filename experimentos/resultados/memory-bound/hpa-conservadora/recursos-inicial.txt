@@ -1,0 +1,2 @@
+memory-bound-b5fb6cb98-5bxk9 -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
+memory-bound-b5fb6cb98-ns9sw -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}

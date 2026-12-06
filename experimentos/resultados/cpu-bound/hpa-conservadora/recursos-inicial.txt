@@ -1,0 +1,2 @@
+cpu-bound-5457586679-gqpsb -> {"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}
+cpu-bound-5457586679-jcqzj -> {"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}
