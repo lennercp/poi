@@ -1,0 +1,17 @@
+APLICACAO     | POLITICA         | RPS_MED |  ERRO_% |   P95_MS |   P99_MS |  PODS | REST | REQ_CPU_MAX | LIM_CPU_MAX | REQ_MEM_MAX | LIM_MEM_MAX
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+cpu-bound     | baseline         |    86.1 |   0.00% |    238.9 |      0.0 |     2 |    0 |        500m |       2000m |       512Mi |      1024Mi
+cpu-bound     | hpa-conservadora |   105.8 |   0.00% |     94.9 |      0.0 |     4 |    0 |       1000m |       4000m |      1024Mi |      2048Mi
+cpu-bound     | hpa-agressiva    |   104.6 |   0.00% |     96.3 |      0.0 |     6 |    0 |       1500m |       6000m |      1536Mi |      3072Mi
+cpu-bound     | vpa-conservadora |    87.4 |   0.00% |    204.1 |      0.0 |     2 |    0 |       2000m |       2000m |       512Mi |      1024Mi
+cpu-bound     | vpa-agressiva    |   105.5 |   0.00% |     91.0 |      0.0 |     2 |    0 |       3305m |      13220m |       512Mi |      1024Mi
+memory-bound  | baseline         |     3.2 |   0.00% |   5709.6 |      0.0 |     2 |    0 |        500m |       2000m |      1024Mi |      2048Mi
+memory-bound  | hpa-conservadora |     4.7 |   0.00% |   3815.3 |      0.0 |     4 |    0 |       1000m |       4000m |      2048Mi |      4096Mi
+memory-bound  | hpa-agressiva    |     4.6 |   0.00% |   4554.0 |      0.0 |     6 |    0 |       1500m |       6000m |      3072Mi |      6144Mi
+memory-bound  | vpa-conservadora |     2.7 |  34.46% |  13770.1 |      0.0 |     2 |    1 |       2000m |       2000m |      1756Mi |      2048Mi
+memory-bound  | vpa-agressiva    |     3.7 |   0.06% |   6429.3 |      0.0 |     2 |    0 |       2336m |       9344m |      1756Mi |      3512Mi
+io-bound      | baseline         |    41.5 |   0.00% |   2385.4 |      0.0 |     1 |    0 |        250m |       1000m |       256Mi |       512Mi
+io-bound      | hpa-conservadora |    58.5 |   0.58% |   1692.1 |      0.0 |     3 |    0 |        750m |       3000m |       768Mi |      1536Mi
+io-bound      | hpa-agressiva    |    57.9 |   0.53% |   1610.2 |      0.0 |     6 |    0 |       1500m |       6000m |      1536Mi |      3072Mi
+io-bound      | vpa-conservadora |    56.9 |   0.00% |   1845.3 |      0.0 |     1 |    0 |        476m |       1000m |       422Mi |       512Mi
+io-bound      | vpa-agressiva    |    38.8 |   0.00% |   2378.1 |      0.0 |     1 |    0 |        296m |       1184m |       422Mi |       845Mi

@@ -1,0 +1,1 @@
+io-bound-0 -> {"limits":{"cpu":"504m","memory":"760516944"},"requests":{"cpu":"126m","memory":"380258472"}}

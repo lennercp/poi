@@ -1,0 +1,6 @@
+memory-bound-b5fb6cb98-hf5k7 -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
+memory-bound-b5fb6cb98-l8r2h -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
+memory-bound-b5fb6cb98-ls22l -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
+memory-bound-b5fb6cb98-mhl9w -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
+memory-bound-b5fb6cb98-rktrm -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
+memory-bound-b5fb6cb98-zdgxg -> {"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"250m","memory":"512Mi"}}
